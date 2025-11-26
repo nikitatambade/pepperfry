@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PepperfryAutomationSuite" parallel="false">
+
+    <!-- Suite-level parameters -->
+    <parameter name="browser" value="chrome"/>
+
+    <test name="SearchAndCheckoutTests">
+
+        <!-- Include the SearchTestClass -->
+        <classes>
+            <class name="tests.SearchTestClass"/>
+        </classes>
+    </test>
+
+</suite>

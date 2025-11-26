@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [PepperfryAutomationSuite]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="SearchAndCheckoutTests(failed)">
+    <classes>
+      <class name="tests.SearchTestClass">
+        <methods>
+          <include name="verifyProductInfo" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="verifyCheckoutProcess" invocation-numbers="0"/>
+          <include name="setUp"/>
+          <include name="searchProductTest" invocation-numbers="0 1 2"/>
+          <include name="verifyProductDetails" invocation-numbers="0 2"/>
+          <include name="verifyUserCannotCheckoutWithEmptyCart"/>
+        </methods>
+      </class> <!-- tests.SearchTestClass -->
+    </classes>
+  </test> <!-- SearchAndCheckoutTests(failed) -->
+</suite> <!-- Failed suite [PepperfryAutomationSuite] -->
